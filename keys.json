@@ -1,0 +1,19 @@
+{
+  "valid_keys": {
+    "YOUR-MASTER-KEY-2024": {
+      "expiry": "2099-12-31",
+      "type": "lifetime",
+      "owner": "YOU",
+      "device_id": "",
+      "max_devices": 1
+    },
+    "DEMO-KEY-001": {
+      "expiry": "2026-04-13",
+      "type": "monthly",
+      "owner": "demo",
+      "device_id": "",
+      "max_devices": 1
+    }
+  },
+  "message": "Validation by YOUR_NAME"
+}
